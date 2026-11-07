@@ -62,9 +62,9 @@ Indonesian tech enthusiast and content creator based in **Jombang, East Java, In
 - **AdamNeoJR** — [Chess.com](https://chess.com/member/AdamNeoJR)
   - Yearly competitive matches at similar skill level
 
-### Community
-- **@thxmylnd** — [Instagram](https://instagram.com/thxmylnd)
-  - Anime and intellectual content, active commenter
+### Repair Community
+- **@septiansyamsi7** — [Instagram](https://www.instagram.com/septiansyamsi7)
+  - middleschool past friend, active commenter on my grob and deal lab for further ai development progress.
 
 ---
 
