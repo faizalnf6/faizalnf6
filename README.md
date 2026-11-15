@@ -89,7 +89,7 @@ Indonesian tech enthusiast and content creator based in **Jombang, East Java, In
 | ⚪ Archived | Chess.com | FinnStrom3693 |
 | ⚪ Archived | YouTube | Finn Strom |
 | 🔵 Rival | Chess.com | AdamNeoJR |
-| 🟣 Community | Instagram | thxmylnd |
+| 🟣 Community | Instagram | Septian Syamsi |
 | 🟠 Service | Smartfren | Home Internet / Mobile |
 ---
 
