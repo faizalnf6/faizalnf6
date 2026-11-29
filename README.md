@@ -1,4 +1,4 @@
-[Cover](https://raw.githubusercontent.com/faizalnf6/faizalnf6/refs/heads/main/assets/zyrex-mithaq1.png)
+![Cover](https://raw.githubusercontent.com/faizalnf6/faizalnf6/refs/heads/main/assets/zyrex-mithaq1.png)
 
 # Faizal Nurul Firdaus — Digital Presence
 
