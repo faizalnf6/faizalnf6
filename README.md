@@ -7,7 +7,7 @@
 [![Mastodon](https://img.shields.io/badge/Mastodon-@izauslanfa78-6364FF?style=flat&logo=mastodon)](https://mastodon.social/@izauslanfa78)
 [![YouTube](https://img.shields.io/badge/YouTube-faizalnurulfirdaus-FF0000?style=flat&logo=youtube)](https://youtube.com/@faizalnurulfirdaus)
 [![Chess.com](https://img.shields.io/badge/Chess.com-ZLockAtDrawArmy-81B64F?style=flat&logo=chess)](https://chess.com/member/ZLockAtDrawArmy)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Faizal Nurul Firdaus-0077B5?style=flat&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/faizal-nurul-firdaus-4768a9421)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Faizal_Nurul_Firdaus-0077B5?style=flat&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/faizal-nurul-firdaus-4768a9421)
 
 ---
 
