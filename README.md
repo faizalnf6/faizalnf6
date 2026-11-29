@@ -44,13 +44,17 @@ Indonesian tech enthusiast and content creator based in **Jombang, East Java, In
 - **Content**: Original character Eiris Zahra stories, personal notes, digital reflections
 - **Status**: 🟡 Medium activity
 
+### 👨‍💻 LinkedIn Indonesia - [Faizal Nurul Firdaus](https://id.linkedin.com/in/faizal-nurul-firdaus-4768a9421)
+- **Content**: Education on work related field
+- **Status**: 🟡 Medium activity
+
 ---
 
 ## 💤 Archived Accounts
 
 | Platform | Handle | Notes |
 |---|---|---|
-| Chess.com | [KindAeroCreese](https://chess.com/member/KindAeroCreese) | Old account; notable loss to French player "sanglier" |
+| Chess.com | [KindAeroCreese](https://chess.com/member/KindAeroCreese) | Old account, notable loss to French player "sanglier" |
 | Chess.com | [FinnStrom3693](https://chess.com/member/FinnStrom3693) | Retired after learning engine defense the hard way |
 | YouTube | [Finn Strom](https://youtube.com/@finnstrom-t3e) | Early AI music experiments, kept for data comparison |
 
@@ -60,11 +64,11 @@ Indonesian tech enthusiast and content creator based in **Jombang, East Java, In
 
 ### Rival & Friend
 - **AdamNeoJR** — [Chess.com](https://chess.com/member/AdamNeoJR)
-  - Yearly competitive matches at similar skill level
+  - Yearly competitive matches at similar skill level.
 
 ### Repair Community
 - **@septiansyamsi7** — [Instagram](https://www.instagram.com/septiansyamsi7)
-  - middleschool past friend, active commenter on my grob and deal lab for further ai development progress.
+  - Middleschool past friend, active commenter on my grob and deal lab for further ai development progress.
 
 ---
 
@@ -83,8 +87,9 @@ Indonesian tech enthusiast and content creator based in **Jombang, East Java, In
 | 🟢 Active | Instagram | izaly78mo |
 | 🟢 Active | YouTube | faizalnurulfirdaus |
 | 🟢 Active | X.com | izauslanfa78 |
-| 🟢 Active | mastodon | izauslanfa78 |
+| 🟢 Active | Mastodon | izauslanfa78 |
 | 🟡 Medium | JustPaste.it | ZLockAtDrawArmy |
+| 🟡 Medium | LinkedIn | Faizal Nurul Firdaus|
 | ⚪ Archived | Chess.com | KindAeroCreese |
 | ⚪ Archived | Chess.com | FinnStrom3693 |
 | ⚪ Archived | YouTube | Finn Strom |
