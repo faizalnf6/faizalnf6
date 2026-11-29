@@ -1,3 +1,5 @@
+[Cover](https://raw.githubusercontent.com/faizalnf6/faizalnf6/refs/heads/main/assets/zyrex-mithaq1.png)
+
 # Faizal Nurul Firdaus — Digital Presence
 
 [![GitHub](https://img.shields.io/badge/GitHub-faizalnf6-181717?style=flat&logo=github)](https://github.com/faizalnf6)
