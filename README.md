@@ -1,12 +1,78 @@
 ![Cover](https://raw.githubusercontent.com/faizalnf6/faizalnf6/refs/heads/main/assets/zyrex-mithaq1.png)
 
-# Faizal Nurul Firdaus — Digital Presence
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-faizalnf6-181717?style=flat&logo=github)](https://github.com/faizalnf6)
-[![X](https://img.shields.io/badge/X-izauslanfa78-000000?style=flat&logo=x)](https://x.com/izauslanfa78)
-[![Mastodon](https://img.shields.io/badge/Mastodon-@izauslanfa78-6364FF?style=flat&logo=mastodon)](https://mastodon.social/@izauslanfa78)
-[![YouTube](https://img.shields.io/badge/YouTube-faizalnurulfirdaus-FF0000?style=flat&logo=youtube)](https://youtube.com/@faizalnurulfirdaus)
-[![Chess.com](https://img.shields.io/badge/Chess.com-ZLockAtDrawArmy-81B64F?style=flat&logo=chess)](https://chess.com/member/ZLockAtDrawArmy)
+# Faizal Nurul Firdaus
+
+**Jombang, East Java · Indonesia**
+
+Civilian · Code Reviewer · Programmer
+
+*Daily mission laborer · Education searcher · Food business learner*
+
+---
+
+### Motto
+> Become adaptive and rightfulness.  
+> Fight glitched, then restructured for rebuild.
+
+</div>
+
+---
+
+### About Me
+
+I am a self-taught programmer and code reviewer focused on **Android** and **C++**.  
+Alongside coding, I work as a daily laborer while continuously learning about education and building a small food business.
+
+I also explore:
+- AI decoder concepts & simple generative models
+- Chess strategy (Rapid & Blitz)
+- Adaptive thinking and constructive learning
+
+Currently involved as **Stakeholder & Architect** at **Power Construct (Grob and Deal Lab)**.
+
+---
+
+### Focus Areas
+
+| Area              | Description                              |
+|-------------------|------------------------------------------|
+| Android           | Application development & code review    |
+| C++               | Core programming & problem solving       |
+| AI / Decoder      | Exploring GPT-style & generative models  |
+| Chess             | Rapid & Blitz, Pawn Storm specialist     |
+| Adaptive Vision   | Pattern recognition & constructive learning |
+
+---
+
+### Tech & Interests
+
+```text
+Languages     : C++, Java (Android), Python (learning)
+Tools         : Android Studio, Git, basic Linux
+Chess         : Rapid & Blitz • Pawn Storm (Finnstrom style)
+Creative      : AI-generated art & music, faith-based + anime aesthetic content
+```
+
+---
+
+### Social & Platforms
+
+- GitHub: [faizalnf6](https://github.com/faizalnf6)
+- Instagram: [@izaly78mo](https://instagram.com/izaly78mo)
+- YouTube: [@faizalnurulfirdaus](https://youtube.com/@faizalnurulfirdaus)
+- X: [@izauslanfa78](https://x.com/izauslanfa78)
+- Chess.com: [ZLockAtDrawArmy](https://www.chess.com/member/ZLockAtDrawArmy)
+
+---
+
+<div align="center">
+
+*Still learning. Still building. Still adapting.*
+
+</div>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Faizal_Nurul_Firdaus-0077B5?style=flat&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/faizal-nurul-firdaus-4768a9421)
 
 ---
