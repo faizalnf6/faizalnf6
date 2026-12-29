@@ -73,9 +73,8 @@ Creative      : AI-generated art & music, faith-based + anime aesthetic content
 
 </div>
 Latest professional work profile :
-<div>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Faizal_Nurul_Firdaus-0077B5?style=flat&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/faizal-nurul-firdaus-4768a9421)
-</div>
-<div>
-[![X](https://img.shields.io/badge/CV_Latest-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/izauslanfa78/status/2137520055378432257)
-</div>
+
+<br>
+
+[![X](https://img.shields.io/badge/X-CV_Latest-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/izauslanfa78/status/2137520055378432257)
