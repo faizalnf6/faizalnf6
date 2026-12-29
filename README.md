@@ -82,8 +82,4 @@ Latest professional work profile :
 
 <br><br>
 
-[![X](https://img.shields.io/badge/X-CV_Latest-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/izauslanfa78/status/2137520055378432257)
-
-<br><br>
-
-[CV Latest](https://x.com/izauslanfa78/status/2137520055378432257)
+[![X](https://img.shields.io/badge/CV_Latest-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/izauslanfa78/status/2137520055378432257)
